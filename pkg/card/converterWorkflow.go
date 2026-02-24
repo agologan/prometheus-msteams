@@ -39,6 +39,7 @@ type AdaptiveCardItem struct {
 // WorkflowConnectorCard represents a Microsoft Teams Workflow connector card message.
 type WorkflowConnectorCard struct {
 	Type        string             `json:"type"`
+	Summary     string             `json:"summary,omitempty"`
 	Attachments []AdaptiveCardItem `json:"attachments"`
 }
 
